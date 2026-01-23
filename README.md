@@ -1,7 +1,7 @@
 # Stock_News_Sentiment_Pipeline
 
 
-An end-to-end Data Engineering pipeline designed to orchestrate the collection of unstructured financial news, perform NLP-driven sentiment transformation, and validate the results through quantitative backtesting across 100+ tickers.
+An end-to-end Data Engineering pipeline designed to orchestrate the collection of unstructured financial news, perform NLP-driven sentiment transformation, and validate the results through quantitative backtesting across 100+ tickers. 
 
 🛠 Technical Stack
 * Language: Python 3.x
